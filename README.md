@@ -16,6 +16,7 @@ Maintained by the team at [Recruit Myself](https://recruitmyself.com). Contribut
 
 ## Resume & ATS Tools
 Tools that score, optimize, or build resumes against Applicant Tracking Systems.
+- [Doc Tool Shed](https://doctoolshed.com/resume/) - Create a resume from a fill-in template and save an editable Word file or PDF without signing up.
 - [Recruit Myself Resume Score](https://recruitmyself.com/resume-score) - Free, instant ATS resume score with actionable fixes. No signup required.
 - [Recruit Myself ATS Optimizer](https://recruitmyself.com/ats-optimizer) - Scan a resume against any job description for a keyword-gap analysis.
 - [Jobscan](https://www.jobscan.co/) - Resume-to-job-description matching.
