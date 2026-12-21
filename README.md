@@ -33,6 +33,7 @@ Tools that score, optimize, or build resumes against Applicant Tracking Systems.
 
 ## Interview Preparation
 - [Recruit Myself Interview Coach](https://recruitmyself.com/coach) - AI mock interviews and prep.
+- [AI Mock Interview](https://aimockinterview.app/) - Free AI mock interview tool with instant feedback on behavioral, HR and technical answers; also covers MBA and graduate admissions interviews.
 - [Pramp](https://www.pramp.com/) - Peer mock interviews.
 - [LeetCode](https://leetcode.com/) - Technical interview practice.
 - [Glassdoor Interviews](https://www.glassdoor.com/) - Company-specific interview questions.
