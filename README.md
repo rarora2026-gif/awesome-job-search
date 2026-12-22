@@ -22,6 +22,7 @@ Tools that score, optimize, or build resumes against Applicant Tracking Systems.
 - [Teal](https://www.tealhq.com/) - Resume builder plus application tracker.
 - [Rezi](https://www.rezi.ai/) - AI resume builder.
 - [Resume Worded](https://resumeworded.com/) - Resume and LinkedIn feedback.
+- [Resume Builder (Android)](https://play.google.com/store/apps/details?id=com.play3rs.resumebuilder) - Free-to-write CV maker for phones: ATS Classic one-column template, cover letter, job-ad keyword comparison, offline editing, PDF export. No account needed.
 
 ## Job Boards & Aggregators
 - [Recruit Myself](https://recruitmyself.com/jobs) - AI job board that scores every live role against your CV; hubs for US, UAE, UK, India, Singapore, Canada.
