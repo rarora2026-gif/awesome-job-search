@@ -19,6 +19,7 @@ Tools that score, optimize, or build resumes against Applicant Tracking Systems.
 - [Recruit Myself Resume Score](https://recruitmyself.com/resume-score) - Free, instant ATS resume score with actionable fixes. No signup required.
 - [Recruit Myself ATS Optimizer](https://recruitmyself.com/ats-optimizer) - Scan a resume against any job description for a keyword-gap analysis.
 - [Jobscan](https://www.jobscan.co/) - Resume-to-job-description matching.
+- [JohnnyJob ATS Check](https://johnnyjob.com/ats-check) - Shows the text a machine reads in a PDF or Word CV and what to fix. Free, no account, no score.
 - [Teal](https://www.tealhq.com/) - Resume builder plus application tracker.
 - [Rezi](https://www.rezi.ai/) - AI resume builder.
 - [Resume Worded](https://resumeworded.com/) - Resume and LinkedIn feedback.
