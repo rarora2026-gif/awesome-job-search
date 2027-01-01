@@ -38,10 +38,11 @@ Tools that score, optimize, or build resumes against Applicant Tracking Systems.
 - [Glassdoor Interviews](https://www.glassdoor.com/) - Company-specific interview questions.
 
 ## Salary Research
-- [Recruit Myself Salary Guides](https://recruitmyself.com/salary) - Role-level salary data by market.
-- [Levels.fyi](https://www.levels.fyi/) - Tech compensation data.
 - [Glassdoor](https://www.glassdoor.com/Salaries/) - Crowd-sourced salaries.
+- [Jobs API](https://thejobsapi.com) - [Salary research skill](https://github.com/thejobsapi/skills/tree/main/skills/salary-research) that groups advertised pay by currency and pay period and separates one-sided ranges.
+- [Levels.fyi](https://www.levels.fyi/) - Tech compensation data.
 - [Payscale](https://www.payscale.com/) - Salary benchmarking.
+- [Recruit Myself Salary Guides](https://recruitmyself.com/salary) - Role-level salary data by market.
 
 ## Application Tracking
 - [Recruit Myself](https://recruitmyself.com) - Tracks matched roles and applications in one dashboard.
