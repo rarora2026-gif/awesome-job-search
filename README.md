@@ -24,6 +24,7 @@ Tools that score, optimize, or build resumes against Applicant Tracking Systems.
 - [Resume Worded](https://resumeworded.com/) - Resume and LinkedIn feedback.
 
 ## Job Boards & Aggregators
+- [FreshRemoteRoles](https://freshremoteroles.com/) - Fully remote jobs checked before listing, straight from company career pages.
 - [Recruit Myself](https://recruitmyself.com/jobs) - AI job board that scores every live role against your CV; hubs for US, UAE, UK, India, Singapore, Canada.
 - [LinkedIn Jobs](https://www.linkedin.com/jobs/) - The largest professional network job board.
 - [Indeed](https://www.indeed.com/) - Global aggregator.
